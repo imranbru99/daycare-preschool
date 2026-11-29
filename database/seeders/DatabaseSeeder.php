@@ -249,5 +249,7 @@ Staff: room-facing appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
